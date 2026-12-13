@@ -1,0 +1,22 @@
+
+# Python environment
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+creditcard.csv
+
+# Trained models and generated files
+fraud_model.joblib
+fraud_model_old.joblib
+config.json
+config_old.json
+sample_transactions.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
